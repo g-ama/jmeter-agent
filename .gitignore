@@ -1,0 +1,7 @@
+/report
+jmeter.log
+results.*
+/venv
+/runs
+__pycache__
+.DS_Store
